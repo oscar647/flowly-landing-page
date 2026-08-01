@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulse — Retrouvez votre concentration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav__inner">
+      <div class="logo">
+        <span class="logo__mark"></span> Pulse
+      </div>
+      <nav class="nav__links">
+        <a href="#fonctionnalites">Fonctionnalités</a>
+        <a href="#temoignages">Témoignages</a>
+        <a href="#tarifs">Tarifs</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="#tarifs" class="btn btn--ghost">Se connecter</a>
+        <a href="#tarifs" class="btn btn--primary">Essai gratuit</a>
+      </div>
+      <button class="nav__burger" id="burgerBtn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <a href="#fonctionnalites">Fonctionnalités</a>
+      <a href="#temoignages">Témoignages</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#tarifs" class="btn btn--primary">Essai gratuit</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__glow"></div>
+    <p class="badge">✨ Nouveau — mode focus intelligent</p>
+    <h1 class="hero__title">Une seule app pour<br /><span class="gradient-text">retrouver votre concentration</span></h1>
+    <p class="hero__subtitle">Pulse organise vos tâches, bloque les distractions et s'adapte à votre énergie du moment. Conçu pour le travail profond.</p>
+    <div class="hero__actions">
+      <a href="#tarifs" class="btn btn--primary btn--lg">Commencer gratuitement</a>
+      <a href="#fonctionnalites" class="btn btn--ghost btn--lg">Voir la démo →</a>
+    </div>
+    <p class="hero__note">Aucune carte bancaire requise · Annulation à tout moment</p>
+
+    <div class="mockup">
+      <div class="mockup__frame">
+        <div class="mockup__notch"></div>
+        <div class="mockup__screen">
+          <div class="mockup__row mockup__row--header"></div>
+          <div class="mockup__row mockup__row--card"></div>
+          <div class="mockup__row mockup__row--card small"></div>
+          <div class="mockup__row mockup__row--bar"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat"><span class="stat__value">42K+</span><span class="stat__label">Utilisateurs actifs</span></div>
+    <div class="stat"><span class="stat__value">2.4M</span><span class="stat__label">Heures de focus enregistrées</span></div>
+    <div class="stat"><span class="stat__value">4.9/5</span><span class="stat__label">Note moyenne</span></div>
+    <div class="stat"><span class="stat__value">-38%</span><span class="stat__label">Temps de distraction</span></div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="fonctionnalites">
+    <p class="eyebrow">Fonctionnalités</p>
+    <h2 class="section-title">Pensé pour le travail profond</h2>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon" style="background:rgba(124,92,255,0.15); color:#7C5CFF;">◆</div>
+        <h3>Mode Focus</h3>
+        <p>Bloque automatiquement les notifications et applications distrayantes pendant vos sessions de travail.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:rgba(76,211,255,0.15); color:#4CD3FF;">◈</div>
+        <h3>Planification adaptative</h3>
+        <p>Pulse réorganise vos tâches selon votre niveau d'énergie détecté au fil de la journée.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:rgba(255,138,92,0.15); color:#FF8A5C;">◇</div>
+        <h3>Statistiques détaillées</h3>
+        <p>Visualisez vos habitudes de concentration avec des rapports hebdomadaires clairs.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:rgba(124,92,255,0.15); color:#7C5CFF;">◆</div>
+        <h3>Synchronisation multi-appareils</h3>
+        <p>Continuez votre session de focus depuis votre téléphone, tablette ou ordinateur.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="testimonial" id="temoignages">
+    <p class="testimonial__quote">« Pulse a changé ma façon de travailler. Je termine enfin mes journées sans cette sensation d'avoir tout fait sauf l'essentiel. »</p>
+    <div class="testimonial__author">
+      <div class="avatar">SN</div>
+      <div>
+        <p class="author__name">Sarah N.</p>
+        <p class="author__role">Product Designer</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="tarifs">
+    <p class="eyebrow">Tarifs</p>
+    <h2 class="section-title">Simple, transparent</h2>
+
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Gratuit</h3>
+        <p class="price">0€ <span>/mois</span></p>
+        <ul>
+          <li>3 sessions focus / jour</li>
+          <li>Statistiques de base</li>
+          <li>1 appareil</li>
+        </ul>
+        <a href="#" class="btn btn--ghost btn--full">Commencer</a>
+      </div>
+      <div class="price-card price-card--highlight">
+        <p class="price-tag">Populaire</p>
+        <h3>Pro</h3>
+        <p class="price">9€ <span>/mois</span></p>
+        <ul>
+          <li>Sessions illimitées</li>
+          <li>Statistiques avancées</li>
+          <li>Synchronisation multi-appareils</li>
+          <li>Support prioritaire</li>
+        </ul>
+        <a href="#" class="btn btn--primary btn--full">Essai gratuit</a>
+      </div>
+      <div class="price-card">
+        <h3>Équipe</h3>
+        <p class="price">7€ <span>/utilisateur</span></p>
+        <ul>
+          <li>Tout Pro inclus</li>
+          <li>Tableau de bord d'équipe</li>
+          <li>Facturation centralisée</li>
+        </ul>
+        <a href="#" class="btn btn--ghost btn--full">Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Prêt à retrouver votre concentration ?</h2>
+    <p>Rejoignez 42 000 utilisateurs qui ont repris le contrôle de leur temps.</p>
+    <a href="#tarifs" class="btn btn--primary btn--lg">Essayer Pulse gratuitement</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="logo"><span class="logo__mark"></span> Pulse</div>
+    <p class="footer__text">Site de démonstration — projet portfolio.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
